@@ -1,0 +1,51 @@
+{
+  "description": "OBYC Account Determination — SAP MM Automatic Postings",
+  "valuation_class": "3000",
+  "chart_of_accounts": "INT",
+  "account_keys": [
+    {
+      "key": "BSX",
+      "description": "Stock Posting",
+      "gl_account": "130000",
+      "triggered_at": "Goods Receipt (MIGO)",
+      "posting": "Debit"
+    },
+    {
+      "key": "WRX",
+      "description": "GR/IR Clearing Account",
+      "gl_account": "191100",
+      "triggered_at": "Goods Receipt and Invoice Posting",
+      "posting": "Credit at GR, Debit at Invoice"
+    },
+    {
+      "key": "KDM",
+      "description": "Exchange Rate Difference",
+      "gl_account": "230000",
+      "triggered_at": "Foreign Currency PO Invoice Posting",
+      "posting": "Debit/Credit"
+    },
+    {
+      "key": "FR1",
+      "description": "Freight Clearing",
+      "gl_account": "191200",
+      "triggered_at": "Goods Receipt (Planned Freight)",
+      "posting": "Credit"
+    },
+    {
+      "key": "PRD",
+      "description": "Price Difference",
+      "gl_account": "281000",
+      "triggered_at": "Invoice with Price Variance",
+      "posting": "Debit/Credit"
+    }
+  ],
+  "gl_accounts": {
+    "130000": "Raw Material Inventory",
+    "160000": "Accounts Payable — Domestic",
+    "191100": "GR/IR Clearing Account",
+    "191200": "Freight Clearing",
+    "230000": "Exchange Rate Difference",
+    "281000": "Price Difference — Materials",
+    "113000": "HDFC Bank — Current Account"
+  }
+}

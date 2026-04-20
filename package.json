@@ -1,0 +1,17 @@
+{
+  "name": "sap-p2p-veritasco",
+  "version": "1.0.0",
+  "description": "SAP MM Procure-to-Pay (P2P) Implementation — VeritasCo Pvt Ltd",
+  "main": "src/index.js",
+  "scripts": {
+    "generate-doc": "node scripts/generate_docx.js",
+    "validate": "node scripts/validate_config.js",
+    "test": "node tests/p2p_scenario_test.js"
+  },
+  "keywords": ["SAP", "MM", "P2P", "Procure-to-Pay", "ERP"],
+  "author": "VeritasCo Pvt Ltd",
+  "license": "MIT",
+  "dependencies": {
+    "docx": "^9.6.1"
+  }
+}

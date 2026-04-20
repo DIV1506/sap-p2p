@@ -1,0 +1,72 @@
+{
+  "description": "MM Pricing Procedure — VeritasCo Standard (ZVTC01)",
+  "pricing_procedure": "ZVTC01",
+  "conditions": [
+    {
+      "step": 100,
+      "counter": 0,
+      "condition_type": "PB00",
+      "description": "Gross Price",
+      "calculation_type": "B",
+      "mandatory": true,
+      "statistical": false
+    },
+    {
+      "step": 110,
+      "counter": 0,
+      "condition_type": "RA00",
+      "description": "Discount on Gross Price (%)",
+      "calculation_type": "A",
+      "mandatory": false,
+      "statistical": false
+    },
+    {
+      "step": 120,
+      "counter": 0,
+      "condition_type": "RA01",
+      "description": "Discount (Absolute)",
+      "calculation_type": "B",
+      "mandatory": false,
+      "statistical": false
+    },
+    {
+      "step": 200,
+      "counter": 0,
+      "condition_type": "FRB1",
+      "description": "Freight (Absolute)",
+      "calculation_type": "B",
+      "mandatory": false,
+      "statistical": false
+    },
+    {
+      "step": 300,
+      "counter": 0,
+      "condition_type": "JMOP",
+      "description": "BED — Basic Excise Duty",
+      "calculation_type": "A",
+      "mandatory": false,
+      "statistical": true
+    },
+    {
+      "step": 310,
+      "counter": 0,
+      "condition_type": "JIP1",
+      "description": "IGST (18%)",
+      "calculation_type": "A",
+      "mandatory": false,
+      "statistical": false
+    }
+  ],
+  "sample_calculation": {
+    "material": "RM-STEEL-001",
+    "quantity": 100,
+    "unit": "KG",
+    "gross_price_per_unit": 85.00,
+    "gross_total": 8500.00,
+    "discount_2_percent": -170.00,
+    "freight": 500.00,
+    "net_value": 8830.00,
+    "igst_18_percent": 1589.40,
+    "invoice_total": 10419.40
+  }
+}

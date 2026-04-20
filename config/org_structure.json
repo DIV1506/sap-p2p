@@ -1,0 +1,31 @@
+{
+  "project": "SAP P2P Implementation — VeritasCo Pvt Ltd",
+  "company_code": {
+    "code": "VTC1",
+    "name": "VeritasCo Pvt Ltd",
+    "currency": "INR",
+    "country": "IN",
+    "fiscal_year_variant": "V3",
+    "chart_of_accounts": "INT"
+  },
+  "plant": {
+    "code": "VTP1",
+    "name": "VeritasCo Manufacturing Plant",
+    "assigned_to_company_code": "VTC1",
+    "country": "IN"
+  },
+  "storage_locations": [
+    { "code": "SL01", "description": "Raw Materials Store", "plant": "VTP1" },
+    { "code": "SL02", "description": "Finished Goods Store", "plant": "VTP1" }
+  ],
+  "purchasing_organization": {
+    "code": "VPO1",
+    "name": "VeritasCo Purchasing Org",
+    "assigned_to_company_code": "VTC1",
+    "assigned_to_plant": "VTP1"
+  },
+  "purchasing_groups": [
+    { "code": "VPG1", "description": "Raw Material Buyers" },
+    { "code": "VPG2", "description": "Capex Buyers" }
+  ]
+}
