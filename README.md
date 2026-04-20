@@ -1,5 +1,5 @@
 # 🔷 SAP MM — Procure-to-Pay (P2P) Project
-### VeritasCo Pvt Ltd | Manufacturing | India
+### Divyanshu Singh
 
 > **Full end-to-end implementation of the Procure-to-Pay cycle in SAP ERP**  
 > Covers MM + FI integration with complete configuration, master data, and process documentation.
@@ -26,7 +26,6 @@
 | Field | Details |
 |---|---|
 | **Project Title** | Implementation of Procure-to-Pay (P2P) Cycle in SAP MM |
-| **Company** | VeritasCo Pvt Ltd |
 | **Industry** | Manufacturing |
 | **Location** | India |
 | **Currency** | INR |
@@ -37,7 +36,6 @@
 ## 🏢 Company Setup
 
 ```
-Company Name  : VeritasCo Pvt Ltd
 Company Code  : VTC1
 Plant         : VTP1
 Storage Loc.  : SL01 (Raw Materials)
@@ -52,7 +50,7 @@ Fiscal Year   : April – March
 ## 🏗️ Organizational Structure
 
 ```
-VTC1 (Company Code — VeritasCo Pvt Ltd)
+VTC1 (Company Code — VTC1)
  └── VTP1 (Plant — Manufacturing Plant)
       └── SL01 (Storage Location — Raw Materials)
            └── VPO1 (Purchasing Organization)
